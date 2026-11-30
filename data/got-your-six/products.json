@@ -473,17 +473,6 @@
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/fernway-stylus-battery-pro"
   },
   {
-    "name": "Got Your Six | Torch Lighter",
-    "brand": "GYS",
-    "img": "https://images.dutchie.com/ae04b4270bfae2e4a71aa5a32d388492?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$2.50",
-    "thc": null,
-    "strain": null,
-    "category": "Specials",
-    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/got-your-six-torch-lighter",
-    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/got-your-six-torch-lighter"
-  },
-  {
     "name": "RAW | Classic Papers | 1 1/4",
     "brand": "RAW",
     "img": "https://images.dutchie.com/4487ca49754d8176485593513a9d604b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -515,6 +504,17 @@
     "category": "Specials",
     "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/zig-zag-ultra-thin-papers-1-1-4",
     "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/zig-zag-ultra-thin-papers-1-1-4"
+  },
+  {
+    "name": "VIBES | Rice Papers | 1 1/4",
+    "brand": "Vibes",
+    "img": "https://images.dutchie.com/ce6894af2cacae1608fbf6c97486fe1f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$1.00",
+    "thc": null,
+    "strain": null,
+    "category": "Specials",
+    "url": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/vibes-rice-papers-1-1-4",
+    "embeddedUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc/product/vibes-rice-papers-1-1-4"
   },
   {
     "name": "Rythm | Animal Face | 3.5g",
