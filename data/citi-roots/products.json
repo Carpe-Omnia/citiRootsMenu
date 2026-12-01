@@ -77,28 +77,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-live-resin-gummies-juicy-peach-x-gsc-sherbet-10pk"
   },
   {
-    "name": "Doctor Solomon's Lotion 200mg | Rescue (THC Rich)",
-    "brand": "Doctor Solomon's",
-    "img": "https://images.dutchie.com/a08673c49ecb55d8e031c0f0766e33ba?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$42.00",
-    "thc": "0.03%",
-    "strain": null,
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fdoctor-solomon-s-lotion-200mg-rescue-thc-rich",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/doctor-solomon-s-lotion-200mg-rescue-thc-rich"
-  },
-  {
-    "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
-    "brand": "Cookies Small Batch",
-    "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$38.50",
-    "thc": "26.55%",
-    "strain": "Indica",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
-  },
-  {
     "name": "Turtle Pie | X Rose | 3.5g",
     "brand": "Turtle Pie Co.",
     "img": "https://images.dutchie.com/87e665d43f336231d3ebae7d9c2f3a6e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -130,6 +108,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody"
+  },
+  {
+    "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
+    "brand": "Cookies Small Batch",
+    "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$38.50",
+    "thc": "26.55%",
+    "strain": "Indica",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
   },
   {
     "name": "Harvest Moon Farms | Purple Elephant",
