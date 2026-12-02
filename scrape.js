@@ -122,6 +122,46 @@ function extractCards(cards, ctx) {
   });
 }
 
+// Dutchie's newer grid layout (cards marked data-testid="product-grid-item"),
+// used on some list pages such as Specials. Runs in the page.
+function extractGridCards(cards, ctx) {
+  return cards.map(card => {
+    const q = sel => card.querySelector(sel);
+    const link = q('a[data-testid="card-link"]') || q('a[href]');
+    const href = link?.getAttribute('href') || null;
+    const slug = href ? href.split('/product/')[1]?.split(/[?#]/)[0] : null;
+    const brandEl = q('[data-testid="card-brand"]');
+    // The name sits just above the brand; the image's alt text is the fallback
+    const name = brandEl?.previousElementSibling?.textContent.trim()
+      || q('img')?.alt?.replace(/^Image of\s*/i, '').replace(/\s*product$/i, '') || null;
+    const strainText = q('[data-testid="card-strain"]')?.textContent.trim() || '';
+    const thcSpan = [...card.querySelectorAll('span')].map(s => s.textContent.trim()).find(t => /^THC:/i.test(t));
+    // On sale: the price box holds the sale price, then "discounted-price" with
+    // the original price and "30% off" in separate elements
+    const disc = q('[data-testid="discounted-price"]');
+    const parts = disc ? [...disc.children].map(c => c.textContent.trim()) : [];
+    const was = parts.find(t => /^\$/.test(t)) || null;
+    const off = parts.find(t => /%\s*off/i.test(t)) || null;
+    const priceBox = disc ? disc.parentElement : q('[data-testid="card-button"]')?.previousElementSibling;
+    const firstPrice = priceBox ? [...priceBox.children].map(c => c.textContent.trim()).find(t => /^\$/.test(t)) : null;
+    const price = firstPrice ? (firstPrice.match(/\$[\d,]+(\.\d+)?/) || [null])[0] : null;
+    const onSale = was && price && was !== price;
+    return {
+      name,
+      brand: brandEl?.textContent.trim() || null,
+      img: q('img')?.getAttribute('src') || null,
+      price,
+      was: onSale ? was : null,
+      deal: onSale && off ? off.toLowerCase() : null,
+      thc: thcSpan ? thcSpan.replace(/^THC:\s*/i, '') : null,
+      strain: /indica|sativa|hybrid/i.test(strainText) ? strainText : null,
+      category: ctx.category,
+      url: ctx.productUrl && slug ? ctx.productUrl.replace('{slug}', slug) : (link ? link.href : null),
+      embeddedUrl: link ? link.href : null,
+    };
+  });
+}
+
 // Dispense menus (cards marked data-testid="card-inner"). Runs in the page.
 function extractDispenseCards(cards, ctx) {
   return cards.map(card => {
@@ -199,8 +239,12 @@ function joinUrl(base, rel) {
 }
 
 async function scrapeList(page, store, section) {
-  const CARD = '[data-testid="product-list-item"]';
-  const frame = await openWithRetry(page, store, joinUrl(store.menuUrl, section.path), CARD, section.title);
+  // Dutchie list pages use one of two card layouts: the older list items or
+  // the newer grid (e.g. Specials). Wait for either, then use whichever is there.
+  const LIST = '[data-testid="product-list-item"]', GRID = '[data-testid="product-grid-item"]';
+  const frame = await openWithRetry(page, store, joinUrl(store.menuUrl, section.path), `${LIST}, ${GRID}`, section.title);
+  const grid = await frame.locator(GRID).count() > 0;
+  const CARD = grid ? GRID : LIST;
 
   // Scroll until no new cards appear (lazy loading).
   let prev = -1;
@@ -212,7 +256,8 @@ async function scrapeList(page, store, section) {
     await page.mouse.wheel(0, 5000);
     await page.waitForTimeout(1500);
   }
-  return frame.$$eval(CARD, extractCards, { category: section.title, productUrl: store.productUrl });
+  return frame.$$eval(CARD, grid ? extractGridCards : extractCards,
+    { category: section.title, productUrl: store.productUrl });
 }
 
 // All carousel sections of a store come from one visit to its menu home page.

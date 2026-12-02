@@ -1,0 +1,25 @@
+{
+  "id": "sky",
+  "name": "Sky Cannabis",
+  "listing": "sky-cannabis-hopewell",
+  "menuUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/",
+  "productUrl": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2F{slug}",
+  "sections": [
+    {
+      "id": "specials",
+      "title": "Specials",
+      "type": "list",
+      "path": "specials",
+      "tagline": "Sky-high quality, down-to-earth prices",
+      "accent": [
+        "#4f86d4",
+        "#93b2df"
+      ]
+    }
+  ],
+  "display": {
+    "theme": "sky",
+    "emblem": "assets/stores/sky/logo.svg",
+    "wordmarkText": "Hopewell · NJ"
+  }
+}

@@ -64,10 +64,23 @@
   // "Wana | 1:1:1 Stay Asleep | THC:CBN:CBG | 10pk" -> title + details, brand prefix dropped
   function splitName(p) {
     var parts = String(p.name).split('|').map(function (s) { return s.trim(); }).filter(Boolean);
-    var norm = function (t) { return String(t).toLowerCase().replace(/[^a-z0-9]/g, ''); };
-    if (parts.length > 1 && p.brand && norm(parts[0]) === norm(p.brand)) parts.shift();
+    // Drop the brand prefix. Menus spell brands loosely ("Belushi Farms" for brand
+    // "Belushi's Farm", "High Grass Premium" for "High Grass Farms"), so a matching
+    // first word is enough. Case, punctuation and a leading "The" don't count.
+    var words = function (t) {
+      return String(t).toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/^the /, '').split(/\s+/).filter(Boolean)
+        .map(function (w) { return w.replace(/s$/, ''); });   // "Belushi's"/"Parks" -> "belushi"/"park"
+    };
+    if (parts.length > 1 && p.brand) {
+      var a = words(parts[0]), b = words(p.brand);
+      if (a.length && b.length && (a.join('') === b.join('') || a[0] === b[0])) parts.shift();
+    }
+    // Strain codes like "(I-H)" or "(S)" repeat the strain pill, so leave them out
+    var clean = function (t) { return t.replace(/\s*\((?:I|S|H|CBD)(?:-(?:I|S|H))?\)/gi, '').trim(); };
+    parts = parts.map(clean).filter(Boolean);
     return { title: parts[0] || p.name, details: parts.slice(1).join(' · ') };
   }
+
   function singular(title) {   // "Staff Picks" -> "Staff Pick", "Specials" -> "Special"
     return String(title).replace(/s$/i, '').replace(/ie$/i, 'y');
   }
@@ -253,6 +266,19 @@
       '</div></article>';
   }
 
+  // Light-coloured store themes need dark text in the top bar over them.
+  var LIGHT_THEMES = ['sky'];
+  var topbarFrame = 0;
+  function updateTopbar() {
+    topbarFrame = 0;
+    var cards = feed.querySelectorAll('.card');
+    var card = cards[Math.round(feed.scrollTop / Math.max(1, feed.clientHeight))];
+    topbar.classList.toggle('on-light', !!card && LIGHT_THEMES.indexOf(card.getAttribute('data-theme')) >= 0);
+  }
+  feed.addEventListener('scroll', function () {
+    if (!topbarFrame) topbarFrame = requestAnimationFrame(updateTopbar);
+  }, { passive: true });
+
   // Load photos just before a card comes into view, and fetch more stores near the end.
   var io = null;
   function watchCards() {
@@ -276,6 +302,7 @@
       c.setAttribute('data-watched', '1');
       io.observe(c);
     });
+    updateTopbar();   // the first card may already be a light one
   }
   function loadImg(img) {
     var src = img.getAttribute('data-src');

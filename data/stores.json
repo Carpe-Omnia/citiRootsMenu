@@ -14,6 +14,7 @@
         "theme": "citi-roots",
         "wordmark": "assets/stores/citi-roots/wordmark.svg",
         "emblem": "assets/stores/citi-roots/emblem.svg",
+        "orientation": "portrait",
         "rotate": 90
       },
       "sections": [
@@ -114,6 +115,33 @@
         }
       ],
       "products": "data/gsng/products.json"
+    },
+    {
+      "id": "sky",
+      "name": "Sky Cannabis",
+      "listing": "sky-cannabis-hopewell",
+      "address": "52 E Broad St unit 9, Hopewell, NJ 08525",
+      "city": "Hopewell",
+      "lat": 40.390559,
+      "lng": -74.75729,
+      "website": "https://www.skycannanj.com/",
+      "phone": "(609) 309-5005",
+      "display": {
+        "theme": "sky",
+        "emblem": "assets/stores/sky/logo.svg",
+        "wordmarkText": "Hopewell · NJ"
+      },
+      "sections": [
+        {
+          "id": "specials",
+          "title": "Specials",
+          "accent": [
+            "#4f86d4",
+            "#93b2df"
+          ]
+        }
+      ],
+      "products": "data/sky/products.json"
     }
   ]
 }

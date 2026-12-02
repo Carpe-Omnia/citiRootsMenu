@@ -37,20 +37,24 @@
   var nextReady = null;   // promise: the hidden layer is filled and its image decoded
 
   /* ---------- Fit the 1080x1920 stage to the screen ---------- */
-  // Some stores use an ordinary landscape TV turned on its side. For those the
-  // store config sets display.rotate (degrees clockwise: 90 when the TV's top
-  // edge faces left, -90 when it faces right) and the whole stage is turned to
-  // match. ?rotate=90 / -90 / 0 in the URL overrides it for testing.
+  // Layout: "landscape" (1920x1080, an ordinary TV, the default) or "portrait"
+  // (1080x1920) from the store config's display.orientation.
+  // A portrait layout on an ordinary TV turned on its side also sets
+  // display.rotate (degrees clockwise: 90 when the TV's top edge faces left,
+  // -90 when it faces right) and the whole stage is turned to match.
+  // ?orientation=portrait|landscape and ?rotate=90|-90|0 override both for testing.
+  var params = new URLSearchParams(location.search);
+  var landscape = (params.get('orientation') || document.body.dataset.orientation || 'landscape') !== 'portrait';
+  document.body.classList.toggle('landscape', landscape);
   var rotation = (function () {
-    var q = new URLSearchParams(location.search).get('rotate');
+    var q = params.get('rotate');
     var r = parseInt(q !== null ? q : (document.body.dataset.rotate || '0'), 10) || 0;
     return (r === 90 || r === -90) ? r : 0;
   })();
   function fitStage() {
     var w = window.innerWidth, h = window.innerHeight;
-    var s = rotation
-      ? Math.min(w / 1920, h / 1080)    // portrait stage laid across a landscape screen
-      : Math.min(w / 1080, h / 1920);
+    if (rotation) { var t = w; w = h; h = t; }   // the stage is turned, so fit it to the turned screen
+    var s = landscape ? Math.min(w / 1920, h / 1080) : Math.min(w / 1080, h / 1920);
     document.getElementById('stage').style.transform =
       (rotation ? 'rotate(' + rotation + 'deg) ' : '') + 'scale(' + s + ')';
   }
@@ -145,11 +149,23 @@
   //   -> title "1:1:1 Stay Asleep Dreamberry", details "THC:CBN:CBG · 10pk"
   function splitName(p) {
     var parts = String(p.name).split('|').map(function (s) { return s.trim(); }).filter(Boolean);
-    // Drop the brand prefix; ignore case and punctuation ("Park's Grove" vs "Parks Grove")
-    var norm = function (t) { return String(t).toLowerCase().replace(/[^a-z0-9]/g, ''); };
-    if (parts.length > 1 && p.brand && norm(parts[0]) === norm(p.brand)) parts.shift();
+    // Drop the brand prefix. Menus spell brands loosely ("Belushi Farms" for brand
+    // "Belushi's Farm", "High Grass Premium" for "High Grass Farms"), so a matching
+    // first word is enough. Case, punctuation and a leading "The" don't count.
+    var words = function (t) {
+      return String(t).toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/^the /, '').split(/\s+/).filter(Boolean)
+        .map(function (w) { return w.replace(/s$/, ''); });   // "Belushi's"/"Parks" -> "belushi"/"park"
+    };
+    if (parts.length > 1 && p.brand) {
+      var a = words(parts[0]), b = words(p.brand);
+      if (a.length && b.length && (a.join('') === b.join('') || a[0] === b[0])) parts.shift();
+    }
+    // Strain codes like "(I-H)" or "(S)" repeat the strain pill, so leave them out
+    var clean = function (t) { return t.replace(/\s*\((?:I|S|H|CBD)(?:-(?:I|S|H))?\)/gi, '').trim(); };
+    parts = parts.map(clean).filter(Boolean);
     return { title: parts[0] || p.name, details: parts.slice(1).join('  ·  ') };
   }
+
 
   // "88%" -> "THC 88%"; values that already say what they are ("THCa 61%") stay as they are
   function thcLabel(t) { return !t ? '' : /^[a-z]/i.test(t) ? t : 'THC ' + t; }

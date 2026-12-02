@@ -515,3 +515,95 @@ body[data-store-theme="got-your-six"] .qr::after {
 body[data-store-theme="got-your-six"] .qr { width: 184px; height: 184px; padding: 14px; }
 body[data-store-theme="got-your-six"] .qr-label { font-size: 26px; }
 body[data-store-theme="got-your-six"] .qr-block { gap: 10px; }
+
+/* ===== Landscape layout (1920x1080, an ordinary TV: the default) =====
+   Section title, product info, price and QR on the left; the photo on the right. */
+body.landscape #stage { width: 1920px; height: 1080px; margin: -540px 0 0 -960px; }
+body.landscape header { right: auto; width: 1000px; height: 400px; padding: 58px 80px 0; }
+body.landscape h1 { margin-top: 18px; font-size: calc(var(--title-size) * 0.8); }
+body.landscape .tagline { margin-top: 12px; font-size: 34px; }
+body.landscape .emblem { top: 136px; right: auto; left: 780px; width: 190px; height: 190px; }
+body.landscape #slides { top: 0; height: 100%; }
+body.landscape .slide { padding: 0; }
+body.landscape .photo {
+  position: absolute;
+  top: 64px; right: 80px;
+  width: 780px; height: 952px;
+  margin: 0;
+}
+body.landscape .panel {
+  position: absolute;
+  top: 392px; left: 80px;
+  width: 920px; height: 590px;
+  margin: 0;
+}
+body.landscape .info { height: 300px; padding-top: 30px; }
+body.landscape footer { left: 80px; right: auto; width: 920px; bottom: 30px; }
+body.landscape .dots { margin-bottom: 18px; }
+body.landscape .watermark { left: 80px; bottom: 80px; width: 900px; margin-left: 0; }
+body.landscape[data-store-theme="got-your-six"] .panel { height: 590px; }
+body.landscape[data-store-theme="got-your-six"] .info { height: 280px; }
+
+/* ===== Store theme: Sky Cannabis (white and sky blue, drifting cloud outlines) =====
+   Everything here is vector or CSS, so it stays sharp on very large screens. */
+body[data-store-theme="sky"] {
+  --bg-1: #f6f9fe;
+  --bg-2: #ffffff;
+  --bg-3: #d9e6f8;
+  --page: #eef4fc;
+  --cream: #1d3461;                       /* text: deep navy */
+  --muted: rgba(29, 52, 97, 0.62);
+  --rule: rgba(29, 52, 97, 0.13);
+  --brand-1: #93b2df;
+  --brand-2: #4f86d4;
+}
+body[data-store-theme="sky"] #stage {
+  background:
+    radial-gradient(1400px 900px at 0% 0%, #ffffff, transparent 70%),
+    linear-gradient(165deg, #ffffff, #f1f6fd 50%, #d9e6f8);
+}
+body[data-store-theme="sky"] .glow { opacity: 0.16; }
+/* Cloud outlines sit in the open space around the content and bob gently;
+   none of them pass behind text. */
+body[data-store-theme="sky"] #stage::before,
+body[data-store-theme="sky"] #stage::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  background: center / contain no-repeat;
+  animation: skybob 36s ease-in-out infinite alternate;
+}
+body[data-store-theme="sky"] #stage::before {      /* small cloud above the product photo */
+  left: 110px; top: 372px; width: 330px; height: 132px;
+  background-image: url("stores/sky/cloud-c.svg");
+}
+body[data-store-theme="sky"] #stage::after {       /* big cloud peeking out from behind the photo */
+  right: 40px; top: 380px; width: 440px; height: 210px;
+  background-image: url("stores/sky/cloud-b.svg");
+  animation-duration: 48s;
+  animation-direction: alternate-reverse;
+}
+body.landscape[data-store-theme="sky"] #stage::before { left: 330px; top: 300px; width: 300px; height: 120px; }
+body.landscape[data-store-theme="sky"] #stage::after { right: -30px; top: 840px; width: 560px; height: 258px; background-image: url("stores/sky/cloud-a.svg"); }
+@keyframes skybob { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+/* Faint clouds along the bottom of the white photo card */
+body[data-store-theme="sky"] .photo {
+  background:
+    url("stores/sky/cloud-c-light.svg") left 34px bottom 30px / 240px auto no-repeat,
+    url("stores/sky/cloud-b-light.svg") right 30px bottom 34px / 260px auto no-repeat,
+    #ffffff;
+}
+
+body[data-store-theme="sky"] h1 { background: linear-gradient(100deg, #1d3461 15%, #4f86d4 95%); -webkit-background-clip: text; background-clip: text; }
+body[data-store-theme="sky"] .eyebrow .wordmark-text { font-size: 34px; letter-spacing: 0.32em; color: #4f86d4; }
+body[data-store-theme="sky"] .emblem { top: 160px; width: 320px; height: 205px; }
+body[data-store-theme="sky"] .emblem::before { background: radial-gradient(closest-side, #ffffff, transparent); opacity: 1; animation: none; }
+body.landscape[data-store-theme="sky"] .emblem { top: 128px; left: 700px; width: 270px; height: 172px; }
+body[data-store-theme="sky"] .photo {
+  box-shadow: 0 0 0 4px rgba(147, 178, 223, 0.45), 0 40px 80px rgba(40, 80, 150, 0.18);
+}
+body[data-store-theme="sky"] .photo .strain { box-shadow: 0 0 0 2px rgba(29, 52, 97, 0.08); }
+body[data-store-theme="sky"] .qr { box-shadow: 0 0 0 4px rgba(147, 178, 223, 0.6), 0 12px 28px rgba(40, 80, 150, 0.15); }
+body[data-store-theme="sky"] .deal .off { background: #2f63b5; }
+body[data-store-theme="sky"] .dots span { background: rgba(29, 52, 97, 0.18); }
+body[data-store-theme="sky"] .bar { background: rgba(29, 52, 97, 0.1); }

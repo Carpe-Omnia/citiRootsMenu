@@ -346,3 +346,30 @@ a { color: inherit; }
   border: 2px dashed rgba(36, 26, 14, 0.35);
   box-shadow: 0 2px 1px rgba(0, 0, 0, 0.45);
 }
+
+/* ===== Store theme: Sky Cannabis (white and sky blue, cloud outlines) ===== */
+.card[data-theme="sky"] {
+  color: #1d3461;
+  background:
+    radial-gradient(120% 60% at 0% 0%, #ffffff, transparent 70%),
+    linear-gradient(170deg, #ffffff, #eef4fc 55%, #d6e4f8);
+}
+.card[data-theme="sky"] .store-name { color: #1d3461; }
+.card[data-theme="sky"] .emblem { width: 104px; height: 62px; }
+.card[data-theme="sky"] .distance { background: rgba(255, 255, 255, 0.75); border-color: rgba(29, 52, 97, 0.15); }
+.card[data-theme="sky"] .section-tag,
+.card[data-theme="sky"] .cta { color: #ffffff; }
+.card[data-theme="sky"] .photo {
+  background:
+    url("stores/sky/cloud-c-light.svg") left 14px bottom 12px / 110px auto no-repeat,
+    url("stores/sky/cloud-b-light.svg") right 12px bottom 14px / 120px auto no-repeat,
+    #ffffff;
+  box-shadow: 0 0 0 3px rgba(147, 178, 223, 0.5), 0 14px 30px rgba(40, 80, 150, 0.18); }
+.card[data-theme="sky"] .details,
+.card[data-theme="sky"] .price-row .was { color: rgba(29, 52, 97, 0.62); }
+.card[data-theme="sky"] .deal { background: #2f63b5; }
+
+/* Top bar over a light card: light fade and dark text instead of the dark fade */
+.topbar { transition: background 0.3s, color 0.3s; }
+.topbar.on-light { background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0)); color: #1d3461; }
+.topbar.on-light .topbar-loc { background: rgba(255, 255, 255, 0.75); color: #1d3461; border-color: rgba(29, 52, 97, 0.2); }

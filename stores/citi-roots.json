@@ -44,6 +44,7 @@
     "theme": "citi-roots",
     "wordmark": "assets/stores/citi-roots/wordmark.svg",
     "emblem": "assets/stores/citi-roots/emblem.svg",
+    "orientation": "portrait",
     "rotate": 90
   }
 }
