@@ -58,7 +58,7 @@
     "name": "My Dad's Stash | TangiLand | 3.5g",
     "brand": "My Dad's Stash",
     "img": "https://images.dutchie.com/377be5b5a5f186e3377ab9850e99d932?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$20.00",
+    "price": "$27.50",
     "thc": "27.86%",
     "strain": "Sativa-Hybrid",
     "category": "Staff Picks",
@@ -91,7 +91,7 @@
     "name": "HIGH ROLLER CLUB | ESPRESSO MARTINI | 5mg",
     "brand": "The High Roller Club",
     "img": "https://images.dutchie.com/aea1efb83b81595a2593b5593c2a5164?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$5.60",
+    "price": "$2.40",
     "thc": "5 mg",
     "strain": null,
     "category": "Staff Picks",
@@ -108,17 +108,6 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fgillie-s-galaxy-joint-custody",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/gillie-s-galaxy-joint-custody"
-  },
-  {
-    "name": "Cookies Small Batch | Blackberry Caviar | 3.5g",
-    "brand": "Cookies Small Batch",
-    "img": "https://images.dutchie.com/fdb3453d22fcf9990dc0d6491df85e25?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$38.50",
-    "thc": "26.55%",
-    "strain": "Indica",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fcookies-small-batch-blackberry-caviar-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/cookies-small-batch-blackberry-caviar-3-5g"
   },
   {
     "name": "Harvest Moon Farms | Purple Elephant",

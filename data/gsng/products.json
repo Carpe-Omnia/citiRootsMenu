@@ -1,17 +1,5 @@
 [
   {
-    "name": "High Wired | Tropic Thunderfunk | Terp Sauce & THCa Infused | Flower | 3.5g",
-    "brand": "High Wired",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_53859f57-9b05-45b2-bbb1-f18161f61a7c?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$32.00",
-    "was": "$80.00",
-    "deal": "60% off",
-    "thc": "THCa 42.52%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/high-wired/high-wired-tropic-thunderfunk-terp-sauce-and-thca-infused-flower-35g"
-  },
-  {
     "name": "Strike | Thunder Punch | 510 Cartridge | 1g",
     "brand": "Strike",
     "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_3438893b-8a4e-4ce8-9e2d-d9807346f57b?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -420,18 +408,6 @@
     "url": "https://gsngdispensary.com/shop/strike/strike-watermelon-z-510-cartridge-1g"
   },
   {
-    "name": "Ozone Reserve | Catalina Haze | Live Resin | Cartridge | 1.0g",
-    "brand": "Ozone Reserve",
-    "img": "https://dispense-images.imgix.net/4a6b95d61dd495176e93073b76faed35?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$24.00",
-    "was": "$60.00",
-    "deal": "60% off",
-    "thc": "80.94%",
-    "strain": "Sativa",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/ozone-reserve/ozone-reserve-catalina-haze-live-resin-cart-10g-1"
-  },
-  {
     "name": "Ozone Reserve | Catalina Haze | Live Resin | Disposable | 1.0g",
     "brand": "Ozone Reserve",
     "img": "https://dispense-images.imgix.net/74e5c2a83ef90a78633ce5b6fc2fbfc5?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -528,18 +504,6 @@
     "url": "https://gsngdispensary.com/shop/ozone-reserve/ozone-reserve-chocolate-dubb-disposable-live-resin-cart-10g-1"
   },
   {
-    "name": "Goodies | Gelonade | Flower | 2.5g",
-    "brand": "Goodies",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_d99b6fa9-187d-42af-83e8-654b5df58cdb?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$12.80",
-    "was": "$32.00",
-    "deal": "60% off",
-    "thc": "THCa 28.44%",
-    "strain": "Sativa Hybrid",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/goodies/goodies-gelonade-flower-25g"
-  },
-  {
     "name": "Green Lightning | M.O.B. | Flower | 3.5G",
     "brand": "Green Lightning",
     "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_ca070f7e-05ab-46ae-91c5-66e42769279c?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
@@ -586,18 +550,6 @@
     "strain": "Hybrid",
     "category": "On The Go",
     "url": "https://gsngdispensary.com/shop/high-wired/high-wired-animal-cake-infused-pre-rolls-single-10g-1"
-  },
-  {
-    "name": "High Wired | Happy Hour #21 | Infused | 10PK | Pre-Rolls | 3.5g",
-    "brand": "High Wired",
-    "img": "https://dispense-images.imgix.net/e2075dbd8d4324f9_773d3520-d5ee-41c0-923a-38780e529020?ixlib=js-2.3.2&fit=fill&h=300&w=300&quality=100&auto=format%2Ccompress&q=50&cs=tinysrgb",
-    "price": "$28.00",
-    "was": "$70.00",
-    "deal": "60% off",
-    "thc": "THCa 61.35%",
-    "strain": "Hybrid",
-    "category": "On The Go",
-    "url": "https://gsngdispensary.com/shop/high-wired/high-wired-happy-hour-21-clips-infused-pre-rolls-10-pack-35g"
   },
   {
     "name": "High Wired | Pave | Infused | 10PK | Pre-Rolls | 3.5g",
