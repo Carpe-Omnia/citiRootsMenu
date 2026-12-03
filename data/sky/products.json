@@ -455,19 +455,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/old-pal-tahoe-og-s-h-ready-to-roll-pre-ground-flower-7g"
   },
   {
-    "name": "Onyx | #34 (H) Live Resin Badder | 1g",
-    "brand": "ONYX",
-    "img": "https://images.dutchie.com/76def74a64d81c051b302963b5e21f84?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$37.00",
-    "was": "$74.00",
-    "deal": "50% off",
-    "thc": "72.99%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fonyx-34-h-live-resin-badder-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/onyx-34-h-live-resin-badder-1g"
-  },
-  {
     "name": "Onyx | #34 (I-H) Live Resin Liquid Diamonds + HTE Disposable Vape | 1g",
     "brand": "ONYX",
     "img": "https://images.dutchie.com/ebcb7d9fbdf5b518287e1dc46fe9c32c?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -648,5 +635,18 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frevelry-sunset-dream-i-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/revelry-sunset-dream-i-pre-rolls-2-pack-1g"
+  },
+  {
+    "name": "Revelry | Super Jack (S) Pre Rolls | 2 Pack (1g)",
+    "brand": "Revelry",
+    "img": "https://images.dutchie.com/8726c4dbcf2cbdd8c2d983f5b8a043f0?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$7.50",
+    "was": "$15.00",
+    "deal": "50% off",
+    "thc": "20.47%",
+    "strain": "Sativa",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frevelry-super-jack-s-pre-rolls-2-pack-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/revelry-super-jack-s-pre-rolls-2-pack-1g"
   }
 ]
