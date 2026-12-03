@@ -10,6 +10,8 @@
       "lng": -74.614011,
       "website": "https://citirootsdispensarynj.com/",
       "phone": "(609) 924-4585",
+      "delivery": null,
+      "deliveryLicensed": false,
       "display": {
         "theme": "citi-roots",
         "wordmark": "assets/stores/citi-roots/wordmark.svg",
@@ -55,6 +57,8 @@
       "lng": -74.604378,
       "website": "https://gotyoursixdispensary.com/",
       "phone": "(732) 444-2060",
+      "delivery": null,
+      "deliveryLicensed": false,
       "display": {
         "theme": "got-your-six",
         "wordmark": "assets/stores/got-your-six/wordmark.png",
@@ -99,6 +103,8 @@
       "lng": -74.615045,
       "website": "https://gstate.co/",
       "phone": "(609) 580-8522",
+      "delivery": null,
+      "deliveryLicensed": false,
       "display": {
         "theme": "gsng",
         "emblem": "assets/stores/gsng/emblem.svg",
@@ -117,6 +123,38 @@
       "products": "data/gsng/products.json"
     },
     {
+      "id": "jersey-meds",
+      "name": "Jersey Meds",
+      "listing": "jersey-meds-pennington",
+      "address": "7 NJ-31, Pennington, NJ 08534",
+      "city": "Pennington",
+      "lat": 40.340062,
+      "lng": -74.796082,
+      "website": "http://jerseymeds.com/",
+      "phone": "(609) 365-3002",
+      "delivery": {
+        "start": "12:00",
+        "end": "18:00"
+      },
+      "deliveryLicensed": true,
+      "display": {
+        "theme": "jersey-meds",
+        "emblem": "assets/stores/jersey-meds/emblem.svg",
+        "wordmarkText": "Jersey Meds"
+      },
+      "sections": [
+        {
+          "id": "best-deals",
+          "title": "Best Deals",
+          "accent": [
+            "#f8c80a",
+            "#a9c43b"
+          ]
+        }
+      ],
+      "products": "data/jersey-meds/products.json"
+    },
+    {
       "id": "sky",
       "name": "Sky Cannabis",
       "listing": "sky-cannabis-hopewell",
@@ -126,6 +164,8 @@
       "lng": -74.75729,
       "website": "https://www.skycannanj.com/",
       "phone": "(609) 309-5005",
+      "delivery": null,
+      "deliveryLicensed": false,
       "display": {
         "theme": "sky",
         "emblem": "assets/stores/sky/logo.svg",

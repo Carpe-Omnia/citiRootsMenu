@@ -373,3 +373,39 @@ a { color: inherit; }
 .topbar { transition: background 0.3s, color 0.3s; }
 .topbar.on-light { background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0)); color: #1d3461; }
 .topbar.on-light .topbar-loc { background: rgba(255, 255, 255, 0.75); color: #1d3461; border-color: rgba(29, 52, 97, 0.2); }
+
+/* Delivery hours chip on the photo (stores with "delivery" hours in their config) */
+.photo .delivery {
+  position: absolute;
+  left: 12px; bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px 6px 10px;
+  border-radius: 999px;
+  background: rgba(12, 14, 12, 0.82);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.photo .delivery svg { width: 17px; height: 17px; flex: none; }
+.photo .delivery.live { background: #1f9d55; }
+.photo .delivery.live::before {         /* pulsing "on now" dot */
+  content: "";
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #fff;
+  animation: livepulse 1.6s ease-in-out infinite;
+}
+@keyframes livepulse { 50% { opacity: 0.25; } }
+
+/* ===== Store theme: Jersey Meds (black and gold) ===== */
+.card[data-theme="jersey-meds"] {
+  background:
+    radial-gradient(90% 50% at 100% 0%, rgba(248, 200, 10, 0.2), transparent 70%),
+    linear-gradient(170deg, #17130b, #0d0b07 50%, #050403);
+}
+.card[data-theme="jersey-meds"] .store-name { color: #f8c80a; text-transform: uppercase; letter-spacing: 0.08em; }
+.card[data-theme="jersey-meds"] .photo { box-shadow: 0 0 0 2px rgba(248, 200, 10, 0.55), 0 16px 34px rgba(0, 0, 0, 0.5); }
+.card[data-theme="jersey-meds"] .photo .deal { background: #f8c80a; color: #14110a; }

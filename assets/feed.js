@@ -81,6 +81,21 @@
     return { title: parts[0] || p.name, details: parts.slice(1).join(' · ') };
   }
 
+  // Delivery hours chip: "Delivering now · until 6 PM" during hours, else "Delivery 12 – 6 PM"
+  function clockText(t, withAmPm) {
+    var p = String(t).split(':'), h = +p[0], m = +p[1] || 0;
+    return (h % 12 || 12) + (m ? ':' + (m < 10 ? '0' : '') + m : '') + (withAmPm ? (h >= 12 ? ' PM' : ' AM') : '');
+  }
+  function deliveryChip(dl) {
+    if (!dl || !dl.start || !dl.end) return '';
+    var mins = function (t) { var p = String(t).split(':'); return (+p[0]) * 60 + (+p[1] || 0); };
+    var start = mins(dl.start), end = mins(dl.end), now = new Date(), t = now.getHours() * 60 + now.getMinutes();
+    var open = start <= end ? (t >= start && t < end) : (t >= start || t < end);
+    var samePart = (+dl.start.split(':')[0] >= 12) === (+dl.end.split(':')[0] >= 12);
+    var text = open ? 'Delivering now · until ' + clockText(dl.end, true)
+      : 'Delivery ' + clockText(dl.start, !samePart) + ' – ' + clockText(dl.end, true);
+    return '<span class="delivery' + (open ? ' live' : '') + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 5.5h12v10h-12zM13.5 9h4.2l3.3 3.6v2.9h-7.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="2" fill="currentColor"/><circle cx="17.5" cy="17.5" r="2" fill="currentColor"/></svg>' + esc(text) + '</span>';
+  }
   function singular(title) {   // "Staff Picks" -> "Staff Pick", "Specials" -> "Special"
     return String(title).replace(/s$/i, '').replace(/ie$/i, 'y');
   }
@@ -237,6 +252,7 @@
           '<img alt="' + esc(n.title) + '" data-src="' + esc(bigImage(p.img)) + '" data-fallback="' + esc(p.img || '') + '">' +
           (strain ? '<span class="strain" data-strain="' + kind + '">' + esc(strain) + '</span>' : '') +
           (p.deal ? '<span class="deal">' + esc(p.deal) + '</span>' : '') +
+          deliveryChip(s.delivery) +
         '</div>' +
         '<div class="panel">' +
           (p.brand ? '<div class="brand">' + esc(p.brand) + '</div>' : '') +

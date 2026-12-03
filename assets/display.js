@@ -167,6 +167,25 @@
   }
 
 
+  /* ---------- Delivery hours pill: "Delivering now · until 6 PM" during hours ---------- */
+  (function () {
+    var el = document.querySelector('.delivery');
+    if (!el) return;
+    var label = el.querySelector('span'), base = label.textContent;
+    var mins = function (t) { var p = String(t).split(':'); return (+p[0]) * 60 + (+p[1] || 0); };
+    var start = mins(el.dataset.start), end = mins(el.dataset.end);
+    var endText = (function (t) { var p = String(t).split(':'), h = +p[0], m = +p[1] || 0;
+      return (h % 12 || 12) + (m ? ':' + (m < 10 ? '0' : '') + m : '') + (h >= 12 ? ' PM' : ' AM'); })(el.dataset.end);
+    function update() {
+      var now = new Date(), t = now.getHours() * 60 + now.getMinutes();
+      var open = start <= end ? (t >= start && t < end) : (t >= start || t < end);
+      el.classList.toggle('live', open);
+      label.textContent = open ? 'Delivering now · until ' + endText : base;
+    }
+    update();
+    setInterval(update, 60 * 1000);
+  })();
+
   // "88%" -> "THC 88%"; values that already say what they are ("THCa 61%") stay as they are
   function thcLabel(t) { return !t ? '' : /^[a-z]/i.test(t) ? t : 'THC ' + t; }
 

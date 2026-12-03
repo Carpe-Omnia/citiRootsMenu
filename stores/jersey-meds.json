@@ -1,0 +1,30 @@
+{
+  "id": "jersey-meds",
+  "name": "Jersey Meds",
+  "listing": "jersey-meds-pennington",
+  "platform": "dispense",
+  "menuUrl": "https://jerseymeds.com/",
+  "productUrl": null,
+  "delivery": {
+    "start": "12:00",
+    "end": "18:00"
+  },
+  "sections": [
+    {
+      "id": "best-deals",
+      "title": "Best Deals",
+      "type": "list",
+      "path": "shop/categories/the-best-deals-in-mercer-county",
+      "tagline": "The best deals in Mercer County",
+      "accent": [
+        "#f8c80a",
+        "#a9c43b"
+      ]
+    }
+  ],
+  "display": {
+    "theme": "jersey-meds",
+    "emblem": "assets/stores/jersey-meds/emblem.svg",
+    "wordmarkText": "Jersey Meds"
+  }
+}

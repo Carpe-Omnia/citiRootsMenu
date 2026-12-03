@@ -26,6 +26,20 @@ function titleHtml(title) {
   return i < 0 ? esc(title) : esc(title.slice(0, i)) + '<br>' + esc(title.slice(i + 1));
 }
 
+// Delivery truck icon for the delivery-hours pill
+const TRUCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 5.5h12v10h-12zM13.5 9h4.2l3.3 3.6v2.9h-7.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="2" fill="currentColor"/><circle cx="17.5" cy="17.5" r="2" fill="currentColor"/></svg>';
+
+// "12:00", "18:00" -> "12 – 6 PM"; "11:30", "21:00" -> "11:30 AM – 9 PM"
+function clock(t) {
+  const [h, m] = String(t).split(':').map(Number);
+  return { text: (h % 12 || 12) + (m ? ':' + String(m).padStart(2, '0') : ''), pm: h >= 12 };
+}
+function hoursLabel(start, end) {
+  const a = clock(start), b = clock(end);
+  return a.pm === b.pm ? `${a.text} – ${b.text} ${b.pm ? 'PM' : 'AM'}`
+    : `${a.text} ${a.pm ? 'PM' : 'AM'} – ${b.text} ${b.pm ? 'PM' : 'AM'}`;
+}
+
 function page(store, section, repo) {
   const d = store.display;
   const sources = [
@@ -39,6 +53,11 @@ function page(store, section, repo) {
   const wordmark = d.wordmark
     ? `<img class="wordmark" src="../${esc(d.wordmark)}" alt="${esc(store.name)}">`
     : `<span class="wordmark-text">${esc(d.wordmarkText || store.name)}</span>`;
+  // Delivery hours, e.g. "delivery": { "start": "12:00", "end": "18:00" }.
+  // display.js switches the text to "Delivering now" during those hours.
+  const dl = store.delivery;
+  const delivery = dl && dl.start && dl.end
+    ? `\n    <div class="delivery" data-start="${esc(dl.start)}" data-end="${esc(dl.end)}">${TRUCK}<span>Delivery ${esc(hoursLabel(dl.start, dl.end))}</span></div>` : '';
   // Optional large, faint brand mark behind everything
   const watermark = d.watermark
     ? `\n  <div class="watermark"><img src="../${esc(d.watermark)}" alt=""></div>` : '';
@@ -59,7 +78,7 @@ function page(store, section, repo) {
   <header>
     <div class="eyebrow">${wordmark}<span class="rule"></span><span class="count"></span></div>${emblem}
     <h1>${titleHtml(section.title)}</h1>
-    <p class="tagline">${esc(section.tagline || '')}</p>
+    <p class="tagline">${esc(section.tagline || '')}</p>${delivery}
   </header>
   <div id="slides"></div>
   <footer>
@@ -127,6 +146,10 @@ const manifest = stores.map(store => {
     lng: l ? l.lng : null,
     website: l ? l.website : null,
     phone: l ? l.phone : null,
+    // Delivery hours from the store config; "deliveryLicensed" is the state
+    // listing's delivery flag, kept for a future "delivery available" filter.
+    delivery: store.delivery && store.delivery.start ? store.delivery : null,
+    deliveryLicensed: l ? !!l.delivery : null,
     display: store.display,
     sections: store.sections.map(s => ({ id: s.id, title: s.title, accent: s.accent })),
     products: `data/${store.id}/products.json`,

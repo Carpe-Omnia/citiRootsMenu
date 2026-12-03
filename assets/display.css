@@ -607,3 +607,73 @@ body[data-store-theme="sky"] .qr { box-shadow: 0 0 0 4px rgba(147, 178, 223, 0.6
 body[data-store-theme="sky"] .deal .off { background: #2f63b5; }
 body[data-store-theme="sky"] .dots span { background: rgba(29, 52, 97, 0.18); }
 body[data-store-theme="sky"] .bar { background: rgba(29, 52, 97, 0.1); }
+
+/* ===== Delivery hours pill (stores with "delivery" hours in their config) ===== */
+/* It sits on the top-right corner of the product photo, clear of the title and price */
+.delivery {
+  position: absolute;
+  top: 524px; right: 104px;            /* portrait: photo spans 80-1000px across, from 500px down */
+  z-index: 3;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 30px 12px 22px;
+  border-radius: 999px;
+  border: 2px solid var(--accent);
+  color: var(--cream);
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.delivery svg { width: 44px; height: 44px; flex: none; color: var(--accent); }
+.delivery.live { background: #1f9d55; border-color: #1f9d55; color: #fff; }
+.delivery.live svg { color: #fff; }
+.delivery.live::before {               /* pulsing "on now" dot */
+  content: "";
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  animation: livepulse 1.6s ease-in-out infinite;
+}
+@keyframes livepulse { 50% { opacity: 0.25; } }
+.delivery { background: var(--bg-1); }
+body.landscape .delivery {
+  top: 92px; right: -810px;            /* header is 1000px wide; photo's right edge is at 1840px */
+  font-size: 28px;
+  padding: 10px 26px 10px 20px;
+}
+body.landscape .delivery svg { width: 38px; height: 38px; }
+
+/* ===== Store theme: Jersey Meds (black and gold, a sunrise glow behind the logo) ===== */
+body[data-store-theme="jersey-meds"] {
+  --bg-1: #14110a;
+  --bg-2: #0d0b07;
+  --bg-3: #050403;
+  --page: #030302;
+  --cream: #f7ecd0;
+  --muted: rgba(247, 236, 208, 0.6);
+  --rule: rgba(248, 200, 10, 0.2);
+  --brand-1: #f8c80a;
+  --brand-2: #a9c43b;
+}
+body[data-store-theme="jersey-meds"] #stage {
+  background:
+    radial-gradient(900px 700px at 88% 6%, rgba(248, 200, 10, 0.16), transparent 70%),
+    radial-gradient(1200px 900px at 0% 100%, rgba(169, 196, 59, 0.08), transparent 70%),
+    linear-gradient(170deg, #17130b, #0d0b07 45%, #050403);
+}
+body[data-store-theme="jersey-meds"] h1 { background: linear-gradient(100deg, #fff4d6 10%, #f8c80a 60%, #d9a90a 95%); -webkit-background-clip: text; background-clip: text; }
+body[data-store-theme="jersey-meds"] .eyebrow .wordmark-text {
+  font-family: var(--font-display);
+  font-size: 40px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f8c80a;
+}
+body[data-store-theme="jersey-meds"] .emblem::before { background: radial-gradient(closest-side, rgba(248, 200, 10, 0.45), transparent); }
+body[data-store-theme="jersey-meds"] .photo { box-shadow: 0 0 0 3px rgba(248, 200, 10, 0.55), 0 40px 90px rgba(0, 0, 0, 0.6); }
+body[data-store-theme="jersey-meds"] .qr { box-shadow: 0 0 0 4px #f8c80a; }
+body[data-store-theme="jersey-meds"] .brand { color: #f8c80a; }
+body[data-store-theme="jersey-meds"] .deal .off { background: #f8c80a; color: #14110a; }
+body[data-store-theme="jersey-meds"] .delivery:not(.live) { background: rgba(10, 9, 6, 0.9); }

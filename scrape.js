@@ -186,7 +186,9 @@ function extractDispenseCards(cards, ctx) {
     let deal = null;
     if (was && price && num(was) > num(price)) {
       const badge = q('a[data-testid="product-card-menu-link-body"] > div')?.textContent.trim() || '';
-      deal = /off/i.test(badge) ? badge.replace(/off/i, 'off') : Math.round((1 - num(price) / num(was)) * 100) + '% off';
+      // The badge area can hold several tags ("New", "30% Off"); keep just the discount
+      const off = badge.match(/\d+\s*%\s*off/i);
+      deal = off ? off[0].toLowerCase() : Math.round((1 - num(price) / num(was)) * 100) + '% off';
     }
     const link = q('a[data-testid="product-card-menu-link-body"]') || q('a[href]');
     const img = q('img');
