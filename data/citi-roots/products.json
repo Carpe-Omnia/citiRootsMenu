@@ -44,17 +44,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/fernway-mochi-live-resin-traveler-vape-1g"
   },
   {
-    "name": "Noble Valley | Wingsuit #3 | 7g",
-    "brand": "Noble Valley Harvest Company",
-    "img": "https://images.dutchie.com/9bced8fc8596c83bdc708864de6186c8?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=104&w=104",
-    "price": "$56.00",
-    "thc": "32.95%",
-    "strain": "Hybrid",
-    "category": "New Arrivals",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fnoble-valley-wingsuit-3-7g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/noble-valley-wingsuit-3-7g"
-  },
-  {
     "name": "My Dad's Stash | TangiLand | 3.5g",
     "brand": "My Dad's Stash",
     "img": "https://images.dutchie.com/377be5b5a5f186e3377ab9850e99d932?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -77,17 +66,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/lost-farm-live-resin-gummies-juicy-peach-x-gsc-sherbet-10pk"
   },
   {
-    "name": "Turtle Pie | X Rose | 3.5g",
-    "brand": "Turtle Pie Co.",
-    "img": "https://images.dutchie.com/87e665d43f336231d3ebae7d9c2f3a6e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$38.50",
-    "thc": "30.19%",
-    "strain": "Hybrid",
-    "category": "Staff Picks",
-    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fturtle-pie-x-rose-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/turtle-pie-x-rose-3-5g"
-  },
-  {
     "name": "HIGH ROLLER CLUB | ESPRESSO MARTINI | 5mg",
     "brand": "The High Roller Club",
     "img": "https://images.dutchie.com/aea1efb83b81595a2593b5593c2a5164?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -97,6 +75,17 @@
     "category": "Staff Picks",
     "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fhigh-roller-club-espresso-martini-5mg",
     "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/high-roller-club-espresso-martini-5mg"
+  },
+  {
+    "name": "Turtle Pie | X Rose | 3.5g",
+    "brand": "Turtle Pie Co.",
+    "img": "https://images.dutchie.com/87e665d43f336231d3ebae7d9c2f3a6e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$38.50",
+    "thc": "30.19%",
+    "strain": "Hybrid",
+    "category": "Staff Picks",
+    "url": "https://citirootsdispensarynj.com/menu/?dtche%5Bpath%5D=product%2Fturtle-pie-x-rose-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/citi-roots/product/turtle-pie-x-rose-3-5g"
   },
   {
     "name": "Gillie's Galaxy | Joint Custody",
