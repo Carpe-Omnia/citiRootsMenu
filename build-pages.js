@@ -156,4 +156,152 @@ const manifest = stores.map(store => {
   };
 });
 fs.writeFileSync(path.join(ROOT, 'data', 'stores.json'), JSON.stringify({ stores: manifest }, null, 2) + '\n');
+
+// ---- Directory of every store's TV pages: dir.html ----
+// A short link to open on a laptop or a store's TV: pick the store, then the page.
+fs.writeFileSync(path.join(ROOT, 'dir.html'), dirPage(stores, manifest));
+console.log(`dir.html: ${stores.length} stores`);
+
+function dirPage(stores, manifest) {
+  const byId = Object.fromEntries(manifest.map(m => [m.id, m]));
+  const data = stores.map(st => {
+    const m = byId[st.id] || {};
+    return {
+      id: st.id,
+      name: st.name,
+      city: m.city || null,
+      logo: st.display.emblem || st.display.wordmark || null,
+      orientation: st.display.orientation || 'landscape',
+      rotate: st.display.rotate || 0,
+      delivery: m.delivery ? hoursLabel(m.delivery.start, m.delivery.end) : null,
+      accent: (st.sections[0] && st.sections[0].accent) || ['#c8f169', '#8fd14f'],
+      sections: st.sections.map(sec => ({ id: sec.id, title: sec.title, tagline: sec.tagline || '' })),
+    };
+  }).sort((a, b) => a.name.localeCompare(b.name));
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Weedr | Store pages</title>
+<style>
+@font-face { font-family: "Fraunces"; font-weight: 600; src: url(assets/fonts/fraunces-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 400; src: url(assets/fonts/outfit-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Outfit"; font-weight: 600; src: url(assets/fonts/outfit-latin-600-normal.woff2) format("woff2"); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { min-height: 100vh; background: radial-gradient(120% 60% at 0% 0%, #17301f, transparent 60%), #0b1510; color: #f6f1e4; font: 400 18px/1.4 "Outfit", system-ui, sans-serif; padding: clamp(20px, 4vw, 56px); }
+a { color: inherit; text-decoration: none; }
+header { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+h1 { font: 600 clamp(30px, 4vw, 46px)/1.1 "Fraunces", Georgia, serif; flex: 1; }
+h1 small { display: block; font: 400 16px "Outfit", sans-serif; color: rgba(246, 241, 228, 0.6); margin-top: 6px; }
+input[type=search] { width: min(320px, 100%); padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.18); background: rgba(0,0,0,0.3); color: inherit; font: inherit; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+.store { display: flex; align-items: center; gap: 18px; padding: 18px; border-radius: 18px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); cursor: pointer; text-align: left; color: inherit; font: inherit; transition: transform 0.15s, border-color 0.15s, background 0.15s; }
+.store:hover, .store:focus-visible { transform: translateY(-2px); border-color: var(--a); background: rgba(255,255,255,0.08); outline: none; }
+.logo { flex: none; width: 76px; height: 76px; border-radius: 14px; background: rgba(0,0,0,0.35); display: grid; place-items: center; padding: 8px; }
+.logo img { max-width: 100%; max-height: 100%; }
+.store b { display: block; font: 600 22px/1.2 "Fraunces", Georgia, serif; }
+.store span { color: rgba(246, 241, 228, 0.6); font-size: 15px; }
+.tag { display: inline-block; margin-top: 6px; padding: 3px 10px; border-radius: 999px; background: #1f9d55; color: #fff; font-size: 12px; font-weight: 600; }
+#detail[hidden], #list[hidden] { display: none; }
+.back { display: inline-flex; gap: 8px; align-items: center; padding: 10px 16px; border-radius: 12px; background: rgba(255,255,255,0.08); border: 0; color: inherit; font: inherit; cursor: pointer; margin-bottom: 24px; }
+.head { display: flex; align-items: center; gap: 20px; margin-bottom: 24px; }
+.head .logo { width: 96px; height: 96px; }
+.head h2 { font: 600 clamp(28px, 4vw, 40px)/1.1 "Fraunces", Georgia, serif; }
+.layout { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 22px; color: rgba(246, 241, 228, 0.7); }
+.layout button { padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.2); background: transparent; color: inherit; font: inherit; font-size: 15px; cursor: pointer; }
+.layout button[aria-pressed=true] { background: var(--a); border-color: var(--a); color: #0b1510; font-weight: 600; }
+.pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.page { display: block; padding: 22px 24px; border-radius: 18px; background: linear-gradient(135deg, var(--a), var(--b)); color: #0b1510; transition: transform 0.15s; }
+.page:hover, .page:focus-visible { transform: translateY(-3px); outline: none; }
+.page b { display: block; font: 600 28px/1.15 "Fraunces", Georgia, serif; }
+.page i { display: block; font-style: normal; opacity: 0.75; margin-top: 4px; }
+.page em { display: inline-block; margin-top: 12px; font-style: normal; font-weight: 600; font-size: 14px; padding: 4px 10px; border-radius: 999px; background: rgba(0,0,0,0.15); }
+.hint { margin-top: 26px; color: rgba(246, 241, 228, 0.55); font-size: 15px; }
+.feedlink { color: #c8f169; }
+</style>
+</head>
+<body>
+<section id="list">
+  <header>
+    <h1>Store pages<small>Pick a store, then the page to put on its TV.</small></h1>
+    <input type="search" id="q" placeholder="Search stores" aria-label="Search stores">
+  </header>
+  <div class="grid" id="grid"></div>
+  <p class="hint">Looking for the phone feed? It's at <a class="feedlink" href="./">the home page</a>.</p>
+</section>
+<section id="detail" hidden></section>
+<script>
+var STORES = ${JSON.stringify(data)};
+var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+var grid = document.getElementById('grid'), list = document.getElementById('list'), detail = document.getElementById('detail');
+var logo = function (s) { return '<div class="logo">' + (s.logo ? '<img src="' + esc(s.logo) + '" alt="">' : '') + '</div>'; };
+
+function renderList(filter) {
+  var f = (filter || '').toLowerCase();
+  grid.innerHTML = STORES.filter(function (s) { return !f || (s.name + ' ' + (s.city || '')).toLowerCase().indexOf(f) >= 0; })
+    .map(function (s) {
+      return '<a class="store" href="#' + esc(s.id) + '" style="--a:' + esc(s.accent[0]) + '">' + logo(s) +
+        '<div><b>' + esc(s.name) + '</b><span>' + esc(s.city || '') + ' · ' + s.sections.length + ' page' + (s.sections.length === 1 ? '' : 's') + '</span>' +
+        (s.delivery ? '<br><span class="tag">Delivery ' + esc(s.delivery) + '</span>' : '') + '</div></a>';
+    }).join('') || '<p>No stores match.</p>';
+}
+
+// Layout choice for the links: the store's own setting, or force wide / tall for a quick look
+var layout = 'store';
+function pageHref(s, sec) {
+  var q = layout === 'wide' ? '?orientation=landscape&rotate=0' : layout === 'tall' ? '?orientation=portrait&rotate=0' : '';
+  return s.id + '/' + sec.id + '.html' + q;
+}
+function storeLayoutText(s) {
+  return s.orientation === 'portrait' ? (s.rotate ? 'tall, on a TV turned on its side' : 'tall') : 'wide';
+}
+
+function renderDetail(s) {
+  var counts = {};
+  detail.style.setProperty('--a', s.accent[0]);
+  detail.style.setProperty('--b', s.accent[1]);
+  detail.innerHTML =
+    '<button class="back" type="button">&larr; All stores</button>' +
+    '<div class="head">' + logo(s) + '<div><h2>' + esc(s.name) + '</h2><span>' + esc(s.city || '') + '</span></div></div>' +
+    '<div class="layout">Layout: ' +
+      ['store', 'wide', 'tall'].map(function (k) {
+        var label = k === 'store' ? 'Store setting (' + storeLayoutText(s) + ')' : k === 'wide' ? 'Wide' : 'Tall';
+        return '<button type="button" data-layout="' + k + '" aria-pressed="' + (layout === k) + '">' + esc(label) + '</button>';
+      }).join('') + '</div>' +
+    '<div class="pages">' + s.sections.map(function (sec) {
+      return '<a class="page" href="' + esc(pageHref(s, sec)) + '" data-section="' + esc(sec.title) + '"><b>' + esc(sec.title) + '</b>' +
+        (sec.tagline ? '<i>' + esc(sec.tagline) + '</i>' : '') + '<em class="count">&nbsp;</em></a>';
+    }).join('') + '</div>' +
+    '<p class="hint">On the TV, double-click the page (or press OK twice on the remote) to go fullscreen.</p>';
+  detail.querySelector('.back').onclick = function () { location.hash = ''; };
+  detail.querySelectorAll('[data-layout]').forEach(function (b) {
+    b.onclick = function () { layout = b.dataset.layout; renderDetail(s); };
+  });
+  // Product counts per page, from the latest scrape
+  fetch('data/' + s.id + '/products.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (items) {
+    items.forEach(function (p) { counts[p.category] = (counts[p.category] || 0) + 1; });
+    detail.querySelectorAll('.page').forEach(function (a) {
+      var n = counts[a.dataset.section] || 0;
+      a.querySelector('.count').textContent = n + ' product' + (n === 1 ? '' : 's');
+    });
+  }).catch(function () {});
+}
+
+function route() {
+  var id = decodeURIComponent(location.hash.slice(1));
+  var s = STORES.filter(function (x) { return x.id === id; })[0];
+  list.hidden = !!s; detail.hidden = !s;
+  if (s) { layout = 'store'; renderDetail(s); window.scrollTo(0, 0); }
+}
+document.getElementById('q').addEventListener('input', function (e) { renderList(e.target.value); });
+window.addEventListener('hashchange', route);
+renderList('');
+route();
+</script>
+</body>
+</html>
+`;
+}
 console.log(`data/stores.json: ${manifest.length} stores (${manifest.filter(m => m.lat != null).length} with a location)`);
