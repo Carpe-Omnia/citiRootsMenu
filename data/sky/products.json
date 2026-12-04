@@ -39,32 +39,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/biss-vice-city-h-infused-pre-roll-1g"
   },
   {
-    "name": "Brute's Roots | Wild Cherry (I-H) Disposable Vape | 1g",
-    "brand": "Brute's Roots",
-    "img": "https://images.dutchie.com/beb20cb77cba79223f94b43ed58d6faf?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$19.50",
-    "was": "$39.00",
-    "deal": "50% off",
-    "thc": "85.26%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbrute-s-roots-wild-cherry-i-h-disposable-vape-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/brute-s-roots-wild-cherry-i-h-disposable-vape-1g"
-  },
-  {
-    "name": "Bullet Train | Baby Yoda (I-H) Diamonds | 1g",
-    "brand": "Bullet Train",
-    "img": "https://images.dutchie.com/00ff124369ebc4a781b29b43d12498a5?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$30.00",
-    "was": "$60.00",
-    "deal": "50% off",
-    "thc": "86.95%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fbullet-train-baby-yoda-i-h-diamonds-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/bullet-train-baby-yoda-i-h-diamonds-1g"
-  },
-  {
     "name": "Doinks | Blueberry (I-H) Infused Pre Roll | 1g",
     "brand": "Doinks",
     "img": "https://images.dutchie.com/7101470d919c4e855c4ce26fbab3b19f?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -221,19 +195,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/high-grass-premium-apple-fritter-h-pre-roll-1g"
   },
   {
-    "name": "Illicit | Chem Butter (S-H) Ready2Roll Pre-Ground Flower | 5g",
-    "brand": "ILLICIT",
-    "img": "https://images.dutchie.com/953a5b490e2a07381c772616e4c6f5e1?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$30.00",
-    "was": "$60.00",
-    "deal": "50% off",
-    "thc": "21.86%",
-    "strain": "Sativa-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fillicit-chem-butter-s-h-ready2roll-pre-ground-flower-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/illicit-chem-butter-s-h-ready2roll-pre-ground-flower-5g"
-  },
-  {
     "name": "Ivory | Lemon Berry (S-H) Live Resin Badder | 1g",
     "brand": "Ivory",
     "img": "https://images.dutchie.com/df47a7e49f0b355b136f95953ba644f7?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -258,19 +219,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fivory-velvet-smoke-h-live-resin-badder-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/ivory-velvet-smoke-h-live-resin-badder-1g"
-  },
-  {
-    "name": "Jerzy Landscapes | TK Headband (H) Pre Rolls | 7 Pack (3.5g)",
-    "brand": "Jerzy Landscapes",
-    "img": "https://images.dutchie.com/487c8c6987b5da03b9d44316d8a8a6ee?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.50",
-    "was": "$45.00",
-    "deal": "50% off",
-    "thc": "22.8%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fjerzy-landscapes-tk-headband-h-pre-rolls-7-pack-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/jerzy-landscapes-tk-headband-h-pre-rolls-7-pack-3-5g"
   },
   {
     "name": "M80 | Vice City (H) Infused Pre Roll | 1g",
@@ -310,19 +258,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fmyhi-og-kush-full-spectrum-2-1-thc-cbd-cbn-i-disposable-vape-2g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/myhi-og-kush-full-spectrum-2-1-thc-cbd-cbn-i-disposable-vape-2g"
-  },
-  {
-    "name": "MyHi | Sour Diesel Full Spectrum 4:1 THC:CBD + THCv & CBC (S) Disposable Vape | 2g",
-    "brand": "MyHi",
-    "img": "https://images.dutchie.com/fc6217820d5c7a0e63374a30247110c4?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$40.00",
-    "was": "$80.00",
-    "deal": "50% off",
-    "thc": "66.38%",
-    "strain": "Sativa",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fmyhi-sour-diesel-full-spectrum-4-1-thc-cbd-thcv-cbc-s-disposable-vape-2g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/myhi-sour-diesel-full-spectrum-4-1-thc-cbd-thcv-cbc-s-disposable-vape-2g"
   },
   {
     "name": "Old Pal | Bubba Kush (I-H) Pre Rolls | 14 Pack (7g)",
@@ -481,19 +416,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/onyx-34-i-h-live-resin-liquid-diamonds-hte-vape-cart-1g-96858"
   },
   {
-    "name": "Onyx | Fruity Snackz 34 (I) Live Resin Liquid Diamonds + HTE Vape Cart | 1g",
-    "brand": "ONYX",
-    "img": "https://images.dutchie.com/4b5ef77c323bbbcf29dcc54458be0ada?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$39.00",
-    "was": "$78.00",
-    "deal": "50% off",
-    "thc": "82.83%",
-    "strain": "Indica",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fonyx-fruity-snackz-34-i-live-resin-liquid-diamonds-hte-vape-cart-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/onyx-fruity-snackz-34-i-live-resin-liquid-diamonds-hte-vape-cart-1g"
-  },
-  {
     "name": "Pyramid | Duramax Diesel (S-H) Sauce Cart | 1g",
     "brand": "Pyramid",
     "img": "https://images.dutchie.com/df4138a09e2e66fd6ff9f50ce7ea4c7b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -518,19 +440,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-inferno-breath-i-h-live-resin-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-inferno-breath-i-h-live-resin-cart-1g"
-  },
-  {
-    "name": "Pyramid | Lime Sorbet (I-H) Burst Disposable | 2g",
-    "brand": "Pyramid",
-    "img": "https://images.dutchie.com/92706b8355dac24610d0e5cf368460d4?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$40.00",
-    "was": "$80.00",
-    "deal": "50% off",
-    "thc": "85.02%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-lime-sorbet-i-h-burst-disposable-2g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-lime-sorbet-i-h-burst-disposable-2g"
   },
   {
     "name": "Pyramid | Molotov Cocktail (H) Live Resin | 1g",
@@ -570,19 +479,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-simmer-down-i-h-live-resin-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-simmer-down-i-h-live-resin-cart-1g"
-  },
-  {
-    "name": "Pyramid | Sweet Grape (I-H) Burst Cart | 1g",
-    "brand": "Pyramid",
-    "img": "https://images.dutchie.com/487a30de781f731539017d4721371824?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$15.00",
-    "was": "$30.00",
-    "deal": "50% off",
-    "thc": "83.31%",
-    "strain": "Indica-Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-sweet-grape-i-h-burst-cart-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-sweet-grape-i-h-burst-cart-1g"
   },
   {
     "name": "Pyramid | Zour Guava (S-H) Live Resin Cart | 1g",
@@ -648,5 +544,109 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frevelry-super-jack-s-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/revelry-super-jack-s-pre-rolls-2-pack-1g"
+  },
+  {
+    "name": "SUN X Megaleaf Tropicana Runtz (H) Cured Resin Cartridge | 1g",
+    "brand": "SUN",
+    "img": "https://images.dutchie.com/d74b5bb299bb51db16f81619ce754618?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$37.50",
+    "was": "$75.00",
+    "deal": "50% off",
+    "thc": "78.45%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fsun-x-megaleaf-tropicana-runtz-h-cured-resin-cartridge-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/sun-x-megaleaf-tropicana-runtz-h-cured-resin-cartridge-1g"
+  },
+  {
+    "name": "SUN X Megaleaf | Tropicana Runtz (H) Cured Resin Disposable | .5g",
+    "brand": "SUN",
+    "img": "https://images.dutchie.com/801cce21fb46e3a0beb3e360d1dc8f9e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$27.50",
+    "was": "$55.00",
+    "deal": "50% off",
+    "thc": "80.71%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fsun-x-megaleaf-tropicana-runtz-h-cured-resin-disposable-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/sun-x-megaleaf-tropicana-runtz-h-cured-resin-disposable-5g"
+  },
+  {
+    "name": "SUN: Eclipse X Niche | Spritzer (I-H) Cured Resin Disposable Vape | .5g",
+    "brand": "SUN",
+    "img": "https://images.dutchie.com/42ddfddc5b8642270b519404e40bdba2?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$27.50",
+    "was": "$55.00",
+    "deal": "50% off",
+    "thc": "73.89%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fsun-eclipse-x-niche-spritzer-i-h-cured-resin-disposable-vape-5g-77503",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/sun-eclipse-x-niche-spritzer-i-h-cured-resin-disposable-vape-5g-77503"
+  },
+  {
+    "name": "Shaka | Banana Cake #20 (H) Pre Roll | 1g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/fccf5559ae477b6115e13fb2f1533f7a?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$7.20",
+    "was": "$12.00",
+    "deal": "40% off",
+    "thc": "33.76%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-banana-cake-20-h-pre-roll-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-banana-cake-20-h-pre-roll-1g"
+  },
+  {
+    "name": "Shaka | Black Rock Lava Cake (H) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/c24b9d576bd80a8186fad3b3e12da267?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "25.66%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-black-rock-lava-cake-h-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-black-rock-lava-cake-h-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Blockberry (H) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/4183e32ac7b12d9bfd1d345378bbce35?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "26.16%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-blockberry-h-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-blockberry-h-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Don Mega (H) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/adb08725cd1f999d8cc033973268449b?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "26.4%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-don-mega-h-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-don-mega-h-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Frosted Truffle Pie (I) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/bd76c2219372e459aa22d26a150d6a6e?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "26.1%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-frosted-truffle-pie-i-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-frosted-truffle-pie-i-flower-3-5g"
   }
 ]
