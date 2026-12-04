@@ -57,7 +57,10 @@
       "lng": -74.604378,
       "website": "https://gotyoursixdispensary.com/",
       "phone": "(732) 444-2060",
-      "delivery": null,
+      "delivery": {
+        "start": "10:00",
+        "end": "19:00"
+      },
       "deliveryLicensed": false,
       "display": {
         "theme": "got-your-six",

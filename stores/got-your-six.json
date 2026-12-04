@@ -5,6 +5,10 @@
   "platform": "dutchie",
   "menuUrl": "https://gotyoursixdispensary.com/stores/got-your-six-llc",
   "productUrl": null,
+  "delivery": {
+    "start": "10:00",
+    "end": "19:00"
+  },
   "sections": [
     {
       "id": "staff-picks",
