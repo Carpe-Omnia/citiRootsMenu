@@ -130,32 +130,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/doinks-wild-melon-h-infused-pre-roll-1g"
   },
   {
-    "name": "Drool | Downtime Stick 2:1:1 (THC:CBD:CBN) | 500mg",
-    "brand": "Drool",
-    "img": "https://images.dutchie.com/b91e189693e9d2758fd01366b063d88d?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$22.50",
-    "was": "$45.00",
-    "deal": "50% off",
-    "thc": "1.84%",
-    "strain": null,
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fdrool-downtime-stick-2-1-1-thc-cbd-cbn-500mg",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/drool-downtime-stick-2-1-1-thc-cbd-cbn-500mg"
-  },
-  {
-    "name": "Edie Parker | KY Jealous (H) Pre Rolls | 2 Pack (1g)",
-    "brand": "Edie Parker",
-    "img": "https://images.dutchie.com/8966868e2ed4dd5fc81ddc5e891d0e85?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$7.50",
-    "was": "$15.00",
-    "deal": "50% off",
-    "thc": "23.67%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fedie-parker-ky-jealous-h-pre-rolls-2-pack-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/edie-parker-ky-jealous-h-pre-rolls-2-pack-1g"
-  },
-  {
     "name": "Escape Artists | Lavender Relief Cream Tube | 2oz",
     "brand": "Escape Artists",
     "img": "https://images.dutchie.com/e3bdb41e302ed93e13e65f5e59783be2?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -455,19 +429,6 @@
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-molotov-cocktail-h-live-resin-1g"
   },
   {
-    "name": "Pyramid | Pink Passion Haze (H) Budder Cart | 1g",
-    "brand": "Pyramid",
-    "img": "https://images.dutchie.com/84207452797262a938476ced85e87fc9?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$20.00",
-    "was": "$40.00",
-    "deal": "50% off",
-    "thc": "86.14%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-pink-passion-haze-h-budder-cart-1g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-pink-passion-haze-h-budder-cart-1g"
-  },
-  {
     "name": "Pyramid | Simmer Down (I-H) Live Resin Cart | 1g",
     "brand": "Pyramid",
     "img": "https://images.dutchie.com/4ad5222edad83d0b10dae349155b9ce3?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
@@ -479,6 +440,19 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-simmer-down-i-h-live-resin-cart-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-simmer-down-i-h-live-resin-cart-1g"
+  },
+  {
+    "name": "Pyramid | Sweet Grape (I-H) Burst Cart | 1g",
+    "brand": "Pyramid",
+    "img": "https://images.dutchie.com/487a30de781f731539017d4721371824?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$15.00",
+    "was": "$30.00",
+    "deal": "50% off",
+    "thc": "83.31%",
+    "strain": "Indica-Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fpyramid-sweet-grape-i-h-burst-cart-1g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/pyramid-sweet-grape-i-h-burst-cart-1g"
   },
   {
     "name": "Pyramid | Zour Guava (S-H) Live Resin Cart | 1g",
@@ -505,19 +479,6 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frevelry-cocoa-swirl-h-pre-rolls-2-pack-1g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/revelry-cocoa-swirl-h-pre-rolls-2-pack-1g"
-  },
-  {
-    "name": "Revelry | Cocoa Swirl (H) Pre Rolls | 7 Pack (3.5g)",
-    "brand": "Revelry",
-    "img": "https://images.dutchie.com/30f41d8d7663547f2764d6fcb0943246?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
-    "price": "$20.00",
-    "was": "$40.00",
-    "deal": "50% off",
-    "thc": "24.84%",
-    "strain": "Hybrid",
-    "category": "Specials",
-    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Frevelry-cocoa-swirl-h-pre-rolls-7-pack-3-5g",
-    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/revelry-cocoa-swirl-h-pre-rolls-7-pack-3-5g"
   },
   {
     "name": "Revelry | Sunset Dream (I) Pre Rolls | 2 Pack (1g)",
@@ -648,5 +609,44 @@
     "category": "Specials",
     "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-frosted-truffle-pie-i-flower-3-5g",
     "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-frosted-truffle-pie-i-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Gold Cash Gold (I) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/d164ae5110d87c33da239290be6d4d38?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "27.5%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-gold-cash-gold-i-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-gold-cash-gold-i-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Hypothermia #1 (I) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/bcb9e1deb620a0c6c1f28840cf846a05?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "23.67%",
+    "strain": "Indica",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-hypothermia-1-i-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-hypothermia-1-i-flower-3-5g"
+  },
+  {
+    "name": "Shaka | Trilla (H) Flower | 3.5g",
+    "brand": "Shaka",
+    "img": "https://images.dutchie.com/d164ae5110d87c33da239290be6d4d38?auto=format%2Ccompress&cs=srgb&fit=max&fill=solid&fillColor=%23fff&ixlib=react-9.8.1&h=188&w=188",
+    "price": "$24.00",
+    "was": "$40.00",
+    "deal": "40% off",
+    "thc": "24.73%",
+    "strain": "Hybrid",
+    "category": "Specials",
+    "url": "https://www.skycannanj.com/store?dtche%5Bpath%5D=product%2Fshaka-trilla-h-flower-3-5g",
+    "embeddedUrl": "https://dutchie.com/embedded-menu/sky-cannabis1/product/shaka-trilla-h-flower-3-5g"
   }
 ]
